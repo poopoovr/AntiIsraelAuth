@@ -12,4 +12,6 @@ api.anotheraxion.com
 harmony.patchinfo.bin
 harmonypatchinfo.bin
 israelauth
+
+[network_only]
 pastebin
